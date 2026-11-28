@@ -38,13 +38,14 @@
     "ready": "Coralia Mail está listo.",
     "noMessages": "No hay mensajes para mostrar.",
     "languageUnavailable": "La traducción al inglés todavía está en preparación.",
-    "hubVersion": "VERSIÓN 2.6 · INTERLUDIO / FELIZ HALLOWEEN",
+    "hubVersion": "VERSIÓN 2.9 · RESTAURACIÓN DEL HUB",
     "hubStatus": "ARCHIVE SYSTEM · 2026",
     "hubNav": {
       "home": "Inicio",
       "archives": "Archivos",
       "people": "Personas",
-      "about": "Sobre el proyecto"
+      "about": "Sobre el proyecto",
+      "news": "Noticias"
     },
     "hubEyebrow": "Notas del equipo · archivo en observación",
     "hubTitle": "Un Misterio<br>En Progreso",
