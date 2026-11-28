@@ -144,6 +144,13 @@ function replaceFlexible(value, from, to) {
     const started = localStorage.getItem('coralia_day12_started_v1') === 'true';
     const finalDeleted = localStorage.getItem('coralia_final_message_deleted_v1') === 'true';
     const en = document.documentElement.lang === 'en';
+    const hintLabels = en
+      ? { eyebrow:'Uncatalogued notes', title:'Hints', intro:'Contextual help for continuing the investigation. Hints adapt to the account’s current state.', status:'INVESTIGATION STATUS' }
+      : { eyebrow:'Notas no catalogadas', title:'Pistas', intro:'Ayudas contextuales para continuar la investigación. Las pistas se adaptan al estado actual de la cuenta.', status:'ESTADO DE LA INVESTIGACIÓN' };
+    document.querySelectorAll('[data-hint-i18n]').forEach(node => {
+      const key = node.dataset.hintI18n;
+      if (hintLabels[key]) node.textContent = hintLabels[key];
+    });
     const current = document.getElementById('hintCurrent');
     const extra = document.getElementById('hintExtra');
     const reveal = document.getElementById('hintReveal');
