@@ -39,7 +39,7 @@
 </div>
 <div class="note unsettling-note">Registro actualizado en 2026. No se han encontrado fotografías ni ubicaciones actuales verificables. Algunas fichas parecen haber sido abiertas después de su último acceso registrado.</div>
 <button class="primary" data-page="archives">← Volver a archivos</button>
-</section><section id="hints" class="page hidden"><div class="eyebrow">Notas no catalogadas</div><h1 style="font-size:clamp(32px,5vw,48px);font-weight:400">Pistas</h1><p>Estas notas no forman parte del registro oficial del Team Cheeseovery. Se han conservado porque parecen describir cómo continuar la revisión.</p><div class="detail"><div class="person-index">ESTADO DE LA INVESTIGACIÓN</div><p id="hintCurrent">Revisa los mensajes recuperados y presta atención a los elementos que no encajan con el historial de la cuenta.</p></div><button class="primary" data-page="home">← Volver al inicio</button></section><section id="about" class="page hidden"><div class="detail"><div class="eyebrow">Project Coralia · 2026</div><h1>Sobre el proyecto</h1><p>Project Coralia es un proyecto narrativo que conecta una interfaz contemporánea con rastros de una web de 2005. La experiencia está pensada para explorar, observar detalles y reconstruir una historia a partir de archivos digitales.</p><p>Coralia Mail es una de las piezas centrales: su interfaz conserva la apariencia de un antiguo servicio de correo, mientras sus mensajes y cambios de estado revelan nuevas capas de la historia.</p><p>Este sitio funciona como índice y archivo. Las secciones se irán habilitando a medida que la experiencia y su sistema de progreso queden conectados.</p><button class="primary" data-page="home">← Volver al inicio</button></div></section></main><footer class="foot"><span>PROJECT CORALIA · TEAM CHEESEOVERY</span><span>Archivo independiente · 2026</span><a class="fiction-link" href="sobre-project-coralia.html">Todo esto es ficción · más información</a></footer></div><!-- Música ambiental opcional: añadir un archivo y controles cuando esté listo. No se reproduce nada por ahora. -->
+</section><section id="hints" class="page hidden"><div class="eyebrow" data-hint-i18n="eyebrow">Notas no catalogadas</div><h1 style="font-size:clamp(32px,5vw,48px);font-weight:400" data-hint-i18n="title">Pistas</h1><p data-hint-i18n="intro">Ayudas contextuales para continuar la investigación. Las pistas se adaptan al estado actual de la cuenta.</p><div class="detail hint-panel"><div class="person-index" data-hint-i18n="status">ESTADO DE LA INVESTIGACIÓN</div><p id="hintCurrent">Revisa los mensajes recuperados y presta atención a los elementos que no encajan con el historial de la cuenta.</p><div class="hint-controls"><button class="primary" type="button" id="hintReveal">Mostrar pista</button><button class="primary" type="button" id="hintNext" hidden>Siguiente pista</button><span id="hintProgress" aria-live="polite">0 / 3</span></div><p id="hintExtra" class="hint-extra" hidden aria-live="polite"></p></div><button class="primary" data-page="home">← Volver al inicio</button></section><section id="about" class="page hidden"><div class="detail"><div class="eyebrow">Project Coralia · 2026</div><h1>Sobre el proyecto</h1><p>Project Coralia es un proyecto narrativo que conecta una interfaz contemporánea con rastros de una web de 2005. La experiencia está pensada para explorar, observar detalles y reconstruir una historia a partir de archivos digitales.</p><p>Coralia Mail es una de las piezas centrales: su interfaz conserva la apariencia de un antiguo servicio de correo, mientras sus mensajes y cambios de estado revelan nuevas capas de la historia.</p><p>Este sitio funciona como índice y archivo. Las secciones se irán habilitando a medida que la experiencia y su sistema de progreso queden conectados.</p><button class="primary" data-page="home">← Volver al inicio</button></div></section></main><footer class="foot"><span>PROJECT CORALIA · TEAM CHEESEOVERY</span><span>Archivo independiente · 2026</span><a class="fiction-link" href="sobre-project-coralia.html">Todo esto es ficción · más información</a></footer></div><!-- Música ambiental opcional: añadir un archivo y controles cuando esté listo. No se reproduce nada por ahora. -->
 <!-- <audio id="hub-ambience" loop preload="none"><source src="assets/ambience.ogg" type="audio/ogg"></audio> -->
 <script>(()=>{const pages=['home','news','archives','people','about','codes','audio','video','hints'];function show(name){pages.forEach(id=>{const el=document.getElementById(id);if(el)el.classList.toggle('hidden',id!==name)});document.querySelectorAll('.nav [data-page]').forEach(button=>{if(button.dataset.page===name)button.setAttribute('aria-current','true');else button.removeAttribute('aria-current')});window.scrollTo({top:0,behavior:'smooth'});history.replaceState(null,'','#'+name)}document.querySelectorAll('[data-page]').forEach(el=>el.addEventListener('click',()=>show(el.dataset.page)));document.querySelectorAll('a[href="#inicio"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();show('home')}));const initial=location.hash.slice(1);show(pages.includes(initial)?initial:'home')})();</script><script src="js/coralia-media.js"></script>
 
@@ -139,16 +139,66 @@ function replaceFlexible(value, from, to) {
  document.dispatchEvent(new Event('coralia:locale-ready'));
 })();
 
-  (function updateArchiveHint(){
+  (function initArchiveHints(){
     const stage = Number(localStorage.getItem('coralia_day12_sync_stage_v1') || '0');
     const started = localStorage.getItem('coralia_day12_started_v1') === 'true';
     const finalDeleted = localStorage.getItem('coralia_final_message_deleted_v1') === 'true';
-    const node = document.getElementById('hintCurrent');
-    if (!node) return;
-    if (started && stage < 6) node.textContent = 'La cuenta ya permite actualizarse otra vez. Cada sincronización recupera una pequeña parte del correo pendiente.';
-    else if (stage >= 6) node.textContent = 'La bandeja ya terminó de sincronizarse. Compara los mensajes nuevos con los registros anteriores; no todos parecen pertenecer al mismo historial.';
-    else if (finalDeleted) node.textContent = 'Hay un mensaje eliminado que sigue afectando al historial. Comprueba qué cambió en la bandeja después de la actualización.';
-    else node.textContent = 'Cuando un mensaje parezca bloquear la actualización, revisa primero ese mensaje. La fecha y el asunto importan más que cualquier palabra suelta.';
+    const en = document.documentElement.lang === 'en';
+    const current = document.getElementById('hintCurrent');
+    const extra = document.getElementById('hintExtra');
+    const reveal = document.getElementById('hintReveal');
+    const next = document.getElementById('hintNext');
+    const progress = document.getElementById('hintProgress');
+    if (!current || !extra || !reveal || !next || !progress) return;
+    const packs = {
+      initial: {
+        summary: ['Cuando un mensaje parezca bloquear la actualización, revisa primero ese mensaje.', 'When a message seems to block the update, inspect that message first.'],
+        clues: [
+          ['Fíjate en la fecha y el asunto, no solo en el remitente.', 'Pay attention to the date and subject, not only the sender.'],
+          ['Después de revisar el mensaje, vuelve a la bandeja e intenta actualizar.', 'After checking the message, return to the inbox and try refreshing again.'],
+          ['Si el comportamiento se repite, compara qué cambió desde la última sincronización.', 'If it happens again, compare what changed since the previous sync.']
+        ]
+      },
+      deleted: {
+        summary: ['Hay un mensaje eliminado que sigue afectando al historial. Comprueba qué cambió en la bandeja después de la actualización.', 'A deleted message is still affecting the history. Check what changed in the inbox after the update.'],
+        clues: [
+          ['Compara el estado actual de la bandeja con los mensajes recuperados antes de la eliminación.', 'Compare the current inbox with the messages recovered before the deletion.'],
+          ['Revisa si el registro de eliminados conserva algo que ya no aparece en la bandeja.', 'Check whether the deleted-items folder retains something that no longer appears in the inbox.'],
+          ['No des por perdido un mensaje solo porque ya no esté en la bandeja principal.', 'Do not assume a message is gone just because it is no longer in the main inbox.']
+        ]
+      },
+      syncing: {
+        summary: ['La cuenta ya permite actualizarse otra vez. Cada sincronización recupera una pequeña parte del correo pendiente.', 'The account can refresh again. Each sync restores a small part of the pending mail.'],
+        clues: [
+          ['Revisa la bandeja después de cada actualización: los mensajes no llegan todos a la vez.', 'Check the inbox after each refresh: the messages do not all arrive at once.'],
+          ['Observa el orden en que aparecen los remitentes y las fechas.', 'Pay attention to the order in which senders and dates appear.'],
+          ['Si una sincronización parece no hacer nada, comprueba si cambió el registro de mensajes.', 'If a sync seems to do nothing, check whether the message log changed.']
+        ]
+      },
+      complete: {
+        summary: ['La bandeja ya terminó de sincronizarse. Compara los mensajes nuevos con los registros anteriores; no todos parecen pertenecer al mismo historial.', 'The inbox has finished syncing. Compare the new messages with earlier records; they do not all seem to belong to the same history.'],
+        clues: [
+          ['Compara las fechas de los mensajes nuevos con las de los registros anteriores.', 'Compare the dates of new messages with those in earlier records.'],
+          ['Presta atención a los remitentes que aparecen en más de una carpeta.', 'Pay attention to senders who appear in more than one folder.'],
+          ['Si dos registros se contradicen, conserva ambos: la diferencia también es una pista.', 'If two records contradict each other, keep both: the difference is also a clue.']
+        ]
+      }
+    };
+    const pack = stage >= 6 ? packs.complete : (started ? packs.syncing : (finalDeleted ? packs.deleted : packs.initial));
+    current.textContent = pack.summary[en ? 1 : 0];
+    let shown = 0;
+    const update = () => {
+      progress.textContent = (en ? 'Clue ' : 'Pista ') + shown + ' / 3';
+      reveal.hidden = shown > 0;
+      next.hidden = shown === 0 || shown >= pack.clues.length;
+      extra.hidden = shown === 0;
+      if (shown > 0) extra.textContent = pack.clues[shown - 1][en ? 1 : 0];
+      reveal.textContent = en ? 'Show first clue' : 'Mostrar primera pista';
+      next.textContent = en ? 'Next clue' : 'Siguiente pista';
+    };
+    reveal.addEventListener('click', () => { shown = 1; update(); });
+    next.addEventListener('click', () => { shown = Math.min(pack.clues.length, shown + 1); update(); });
+    update();
   })();
 </script>
 <script src="js/coralia-news.js"></script>
