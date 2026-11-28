@@ -38,13 +38,14 @@
     "ready": "Coralia Mail is ready.",
     "noMessages": "There are no messages to display.",
     "languageUnavailable": "English translation is available.",
-    "hubVersion": "VERSION 2.6 · INTERLUDE / HAPPY HALLOWEEN",
+    "hubVersion": "VERSION 2.9 · HUB RESTORATION",
     "hubStatus": "ARCHIVE SYSTEM · 2026",
     "hubNav": {
       "home": "Home",
       "archives": "Archives",
       "people": "People",
-      "about": "About the project"
+      "about": "About the project",
+      "news": "News"
     },
     "hubEyebrow": "Team notes · archive under observation",
     "hubTitle": "A Mystery<br>In Progress",
@@ -1095,6 +1096,8 @@
     "Teaser de Derrybound": "Derrybound teaser",
     "Adjunto al mensaje «Los tengo» · 13/10/2005": "Attached to the message “Los tengo” · 13/10/2005",
     "El vídeo original se conserva en español. Los subtítulos y cualquier otro material VHS se trabajarán por separado más adelante.": "The original video remains in Spanish. Subtitles and any other VHS material will be handled separately later.",
-    "También acepta la tilde; requiere que el mensaje exista.": "The accented spelling also works; the message must have been unlocked."
+    "También acepta la tilde; requiere que el mensaje exista.": "The accented spelling also works; the message must have been unlocked.",
+    "VERSIÓN 2.9 · RESTAURACIÓN DEL HUB": "VERSION 2.9 · HUB RESTORATION",
+    "Noticias": "News"
   }
 }
