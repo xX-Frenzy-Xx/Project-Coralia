@@ -544,3 +544,33 @@ a {
 .hint-entry button:hover{color:#dce9ff}
 .person-card{border-color:#2a3a52;background:linear-gradient(145deg,#101a2c,#0a1322)}
 @media(max-width:650px){.news-grid{grid-template-columns:1fr}.news-card{padding:17px}}
+
+/* v2.9.1: unified dossier palette and functional hint controls. */
+.person-card,
+.person-card.incomplete,
+.person-card.missing {
+  opacity: 1;
+  border-color: #2a3a52;
+  border-style: solid;
+  background: linear-gradient(145deg, #101a2c, #0a1322);
+}
+.person-card.incomplete .person-index,
+.person-card.incomplete .redacted,
+.person-card.missing .person-index {
+  color: #8295b0;
+}
+.unsettling-note {
+  border-left-color: var(--accent);
+  background: #101f38;
+  color: #c7d4e9;
+}
+.page#people h1::after { color: #829ac0; }
+.nav button[data-page="people"]::after {
+  background: #8eafd9;
+  box-shadow: 0 0 8px #8eafd966;
+}
+.hint-panel { max-width: 760px; }
+.hint-controls { display:flex; align-items:center; flex-wrap:wrap; gap:10px; margin-top:16px; }
+.hint-controls .primary { margin-top:0; }
+#hintProgress { color:var(--muted); font-size:12px; letter-spacing:.08em; }
+.hint-extra { margin:16px 0 0; padding:13px 15px; border-left:2px solid var(--accent); background:#101f38; color:var(--text)!important; }
