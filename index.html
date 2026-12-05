@@ -51,23 +51,35 @@ function updateArchiveProgress(){
  const codeItems=[...document.querySelectorAll('[data-code-entry]')];
  codeItems.forEach(item=>{
    const done=used.includes(item.dataset.codeEntry);
+   item.style.display=done?'':'none';
    item.classList.toggle('is-complete',done);
    const state=item.querySelector('.archive-state');
    if(state)state.textContent=done?(isEn?'Used':'Utilizado'):(isEn?'Not used':'Pendiente');
  });
- const audioFlags={movistar:'coralia_movistar_audio_heard_v6',frenzy:'coralia_frenzy_audio_heard_v1'};
- let audioDone=0;
- Object.entries(audioFlags).forEach(([id,key])=>{
-   const done=localStorage.getItem(key)==='true';if(done)audioDone++;
+ const audioFlags={
+   movistar:{key:'coralia_movistar_audio_heard_v6',available:true},
+   frenzy:{key:'coralia_frenzy_audio_heard_v1',available:localStorage.getItem('coralia_frenzy_mail_persisted_v12')==='true'}
+ };
+ let audioDone=0,audioAvailable=0;
+ Object.entries(audioFlags).forEach(([id,config])=>{
+   const done=localStorage.getItem(config.key)==='true';
+   const available=config.available||done;
    const item=document.querySelector('[data-audio-progress="'+id+'"]');
-   if(item){item.classList.toggle('is-complete',done);const state=item.querySelector('.archive-state');if(state)state.textContent=done?(isEn?'Heard completely':'Escuchado completo'):(isEn?'Not heard':'Sin escuchar');}
+   if(item){
+     item.style.display=available?'':'none';
+     item.classList.toggle('is-complete',done);
+     const state=item.querySelector('.archive-state');
+     if(state)state.textContent=done?(isEn?'Heard completely':'Escuchado completo'):(isEn?'Not heard':'Sin escuchar');
+   }
+   if(available){audioAvailable++;if(done)audioDone++;}
  });
  const videoDone=localStorage.getItem('coralia_teaser_video_watched_v1')==='true';
+ const videoAvailable=localStorage.getItem('coralia_day13_derrybound_message_v1')==='true'||videoDone;
  const videoItem=document.querySelector('[data-video-progress="derrybound"]');
- if(videoItem){videoItem.classList.toggle('is-complete',videoDone);const state=videoItem.querySelector('.archive-state');if(state)state.textContent=videoDone?(isEn?'Watched completely':'Visto completo'):(isEn?'Pending playback':'Pendiente de reproducción');}
+ if(videoItem){videoItem.style.display=videoAvailable?'':'none';videoItem.classList.toggle('is-complete',videoDone);const state=videoItem.querySelector('.archive-state');if(state)state.textContent=videoDone?(isEn?'Watched completely':'Visto completo'):(isEn?'Pending playback':'Pendiente de reproducción');}
  const completedCodes=codeItems.filter(item=>used.includes(item.dataset.codeEntry)).length;
- const codesStatus=document.getElementById('codes-status');if(codesStatus)codesStatus.textContent=isEn?('Codes used: '+completedCodes+' / '+codeItems.length):('Códigos utilizados: '+completedCodes+' / '+codeItems.length);
- const audioStatus=document.getElementById('audio-status');if(audioStatus)audioStatus.textContent=isEn?('Recordings completed: '+audioDone+' / 2'):('Grabaciones completadas: '+audioDone+' / 2');
+ const codesStatus=document.getElementById('codes-status');if(codesStatus)codesStatus.textContent=isEn?('Codes used: '+completedCodes):('Códigos utilizados: '+completedCodes);
+ const audioStatus=document.getElementById('audio-status');if(audioStatus)audioStatus.textContent=isEn?('Recordings completed: '+audioDone+' / '+audioAvailable):('Grabaciones completadas: '+audioDone+' / '+audioAvailable);
  const videoStatus=document.getElementById('video-status');if(videoStatus)videoStatus.textContent=isEn?(videoDone?'Video completed: 1 / 1':'Videos completed: 0 / 1'):(videoDone?'Vídeo completado: 1 / 1':'Vídeos completados: 0 / 1');
 }
 window.addEventListener('storage',updateArchiveProgress);
