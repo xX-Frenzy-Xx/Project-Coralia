@@ -38,13 +38,14 @@
     "ready": "Coralia Mail is ready.",
     "noMessages": "There are no messages to display.",
     "languageUnavailable": "English translation is available.",
-    "hubVersion": "VERSION 2.6 · INTERLUDE / HAPPY HALLOWEEN",
+    "hubVersion": "VERSION 2.9 · HUB RESTORATION",
     "hubStatus": "ARCHIVE SYSTEM · 2026",
     "hubNav": {
       "home": "Home",
       "archives": "Archives",
       "people": "People",
-      "about": "About the project"
+      "about": "About the project",
+      "news": "News"
     },
     "hubEyebrow": "Team notes · archive under observation",
     "hubTitle": "A Mystery<br>In Progress",
@@ -215,7 +216,7 @@
       "date": "11/10/05 16:42"
     },
     "daily-friend": {
-      "sender": "Rafa · rafa_05@hotmail.com",
+      "sender": "Raphael · rafa_05@hotmail.com",
       "subject": "Did you leave so quickly?",
       "date": "10/10/05 09:14"
     },
@@ -240,7 +241,7 @@
       "date": "10/10/05 10:12"
     },
     "halloween-party": {
-      "sender": "Rafa",
+      "sender": "Raphael",
       "subject": "Re: Should we do something for Halloween?",
       "date": "10/10/05 14:48"
     },
@@ -294,7 +295,7 @@
     },
     "day12-rafa": {
       "folder": "inbox",
-      "sender": "Rafa",
+      "sender": "Raphael",
       "subject": "I found the link",
       "date": "12/10/05 17:26"
     },
@@ -340,7 +341,7 @@
       "html": "<button class=\"fakebutton back\" data-back>← Back to junk mail</button><h2>RE: Exclusive offer — today only</h2><div class=\"meta\">From: ofertas_medicas@bulk-mail.example<br>To: vela.skyline@coralia.net<br>Date: Friday, October 7, 2005, 02:08</div><div class=\"bodytext\">Hello dear customer!\n\nSpecial offer just for YOU. Buy today and get 70% discount. This message is not spam, please do not report us.\n\nClick here to unsubscribe from all future messages.</div><div class=\"attachment\">[LINK BLOCKED]</div>"
     },
     "movistar": {
-      "html": "<button class=\"fakebutton back\" data-back>← Back to inbox</button><h2>New voicemail from Movistar - 555-3492</h2><div class=\"meta\">From: Buzon_Movistar_Auto@movistar.com<br>To: vela.skyline@coralia.net<br>Date: Monday, October 10, 2005, 2:00 AM</div><div class=\"bodytext\">Estimado cliente,\n\nUsted tiene un nuevo mensaje de voz en su buzón automático. Puede escuchar la grabación adjunta a continuación.</div><div class=\"attachment\" style=\"display:block;max-width:520px\"><div style=\"font-weight:bold;margin-bottom:8px\">♫ MOVISTAR_VM_05_REC.AMR.mp3</div><div style=\"font-size:11px;margin-bottom:10px\">Voicemail · Audio file</div><audio data-localized-audio=\"movistarVm05\" controls preload=\"metadata\" style=\"width:100%\"><source src=\"MOVISTAR_VM_05_REC.AMR.mp3\" type=\"audio/mpeg\">Your browser cannot play this audio.</audio></div>"
+      "html": "<button class=\"fakebutton back\" data-back>← Back to inbox</button><h2>New voicemail from Movistar - 555-3492</h2><div class=\"meta\">From: Buzon_Movistar_Auto@movistar.com<br>To: vela.skyline@coralia.net<br>Date: Monday, October 10, 2005, 2:00 AM</div><div class=\"bodytext\">Dear customer,\n\nYou have a new voicemail in your mailbox. You can listen to the attached recording below.</div><div class=\"attachment\" style=\"display:block;max-width:520px\"><div style=\"font-weight:bold;margin-bottom:8px\">♫ MOVISTAR_VM_05_REC.AMR.mp3</div><div style=\"font-size:11px;margin-bottom:10px\">Voicemail · Audio file</div><audio data-localized-audio=\"movistarVm05\" controls preload=\"metadata\" style=\"width:100%\"><source src=\"MOVISTAR_VM_05_REC.AMR.mp3\" type=\"audio/mpeg\">Your browser cannot play this audio.</audio></div>"
     },
     "welcome": {
       "html": "<button class=\"fakebutton back\" data-back>← Back to inbox</button><h2>Welcome to Coralia</h2><div class=\"meta\">From: equipo@coralia.net<br>To: vela.skyline@coralia.net<br>Date: Saturday, September 3, 2005, 16:20</div><div class=\"bodytext\">Hello!\n\nThank you for creating your Coralia Mail account. Here you can stay in touch with friends, share files, and save your important messages.\n\nWe hope you enjoy your little space on the Internet.\n\n— The Coralia Team</div>"
@@ -397,10 +398,10 @@
       "html": "<button class=\"fakebutton back\" data-back>← Back to sent</button><h2>Party photos</h2><div class=\"meta\">From: vela.skyline@coralia.net<br>To: nora.paz@hotmail.com<br>Date: Monday, October 10, 2005, 18:32</div><div class=\"bodytext\">I'm sending you the photos I took at the family gathering. Some came out blurry, but a few are nice. I compressed them so they wouldn't be too large; if you want the originals, I'll send them when I get home. Thanks for helping me put everything away at the end. Let me know if you'd like me to print any.</div>"
     },
     "sent-class": {
-      "html": "<button class=\"fakebutton back\" data-back>← Back to sent</button><h2>Notes from the week</h2><div class=\"meta\">From: vela.skyline@coralia.net<br>To: grupo.universidad@hotmail.com<br>Date: Sunday, October 9, 2005, 20:06</div><div class=\"bodytext\">Hi, I'm attaching today's notes. If anyone has what the professor explained at the end, could you send it to me? I think he mentioned some pages from the book and an activity for next week, but I was copying the previous part and didn't hear him. Please also check the document date in case I saved it incorrectly. Thanks.</div><div class=\"attachment\">▧ apuntes_semana.doc &nbsp; (archivo no disponible)</div>"
+      "html": "<button class=\"fakebutton back\" data-back>← Back to sent</button><h2>Notes from the week</h2><div class=\"meta\">From: vela.skyline@coralia.net<br>To: grupo.universidad@hotmail.com<br>Date: Sunday, October 9, 2005, 20:06</div><div class=\"bodytext\">Hi, I'm attaching today's notes. If anyone has what the professor explained at the end, could you send it to me? I think he mentioned some pages from the book and an activity for next week, but I was copying the previous part and didn't hear him. Please also check the document date in case I saved it incorrectly. Thanks.</div><div class=\"attachment\">▧ apuntes_semana.doc &nbsp; (file unavailable)</div>"
     },
     "sent-psyco": {
-      "html": "<button class=\"fakebutton back\" data-back>← Back to sent</button><h2>Frenzy URGENT</h2><div class=\"meta\">From: vela.skyline@coralia.net<br>To: psycoone12@hotmail.com<br>Date: <span id=\"sentPsycoDate\">Tuesday, October 11, 2005, 00:12</span></div><div class=\"bodytext\">Frenzy is in shock at Central Hospital.\n\nEarly this morning, after the party he never managed to reach, some guards found him near the building; he's cold and staring blankly. His heart is beating as usual, but he's... in shock?! He's not injured, just... cold. I don't understand!\n\nIt's as if something got inside him, or as if something is missing. When they first told me, I thought it was a joke; I wish it had been... I had to go over and take the keys from under his doormat to look for his papers; I only found his university things and an ID. I don't know what to do! I can't handle this alone. All I know is he sent me this voicemail and... I'm attaching it.\n\nPlease don't panic, okay? He's your coworker, our friend; you know he's not crazy. I think someone scared him or did something serious to him. Or maybe he shouldn't have gone into that paranormal place.\n\nPlease don't reply to this message. If you're going to help me, go straight to Central Hospital.</div><div class=\"attachment\" style=\"display:block;max-width:520px\"><div style=\"font-weight:bold;margin-bottom:7px\">♫ MOVISTAR_VM_05_REC.AMR.mp3</div><div style=\"font-size:11px;color:#a54a4a\">Archivo adjunto no disponible</div><div style=\"margin-top:8px;padding:8px;background:#f8eaea;border:1px solid #e0b4b4;color:#944848\">The file cannot be found. It may have been moved or deleted.</div></div>"
+      "html": "<button class=\"fakebutton back\" data-back>← Back to sent</button><h2>Frenzy URGENT</h2><div class=\"meta\">From: vela.skyline@coralia.net<br>To: psycoone12@hotmail.com<br>Date: <span id=\"sentPsycoDate\">Tuesday, October 11, 2005, 00:12</span></div><div class=\"bodytext\">Frenzy is in shock at Central Hospital.\n\nEarly this morning, after the party he never managed to reach, some guards found him near the building; he's cold and staring blankly. His heart is beating as usual, but he's... in shock?! He's not injured, just... cold. I don't understand!\n\nIt's as if something got inside him, or as if something is missing. When they first told me, I thought it was a joke; I wish it had been... I had to go over and take the keys from under his doormat to look for his papers; I only found his university things and an ID. I don't know what to do! I can't handle this alone. All I know is he sent me this voicemail and... I'm attaching it.\n\nPlease don't panic, okay? He's your coworker, our friend; you know he's not crazy. I think someone scared him or did something serious to him. Or maybe he shouldn't have gone into that paranormal place.\n\nPlease don't reply to this message. If you're going to help me, go straight to Central Hospital.</div><div class=\"attachment\" style=\"display:block;max-width:520px\"><div style=\"font-weight:bold;margin-bottom:7px\">♫ MOVISTAR_VM_05_REC.AMR.mp3</div><div style=\"font-size:11px;color:#a54a4a\">Attachment unavailable</div><div style=\"margin-top:8px;padding:8px;background:#f8eaea;border:1px solid #e0b4b4;color:#944848\">The file cannot be found. It may have been moved or deleted.</div></div>"
     },
     "sent-old": {
       "html": "<button class=\"fakebutton back\" data-back>← Back to sent</button><h2>Account problem</h2><div class=\"meta\">From: vela.skyline@coralia.net<br>To: soporte@coralia.net<br>Date: Saturday, October 8, 2005, 11:48</div><div class=\"bodytext\">Hello. Some old messages aren't showing up in my inbox, and I don't remember deleting them. Is there any way to recover them?</div>"
@@ -415,7 +416,7 @@
       "html": "<button class=\"fakebutton back\" data-back>← Back to junk mail</button><h2>RE: RE: Forward this to 10 people</h2><div class=\"meta\">From: suerte_infinita@cadena-mail.example<br>To: vela.skyline@coralia.net<br>Date: Thursday, October 6, 2005, 06:10</div><div class=\"bodytext\">If you don't forward this email before midnight, you'll have seven years of bad luck. If you do, you'll receive an incredible surprise. Don't break the chain!</div>"
     },
     "spam-dialup": {
-      "html": "<button class=\"fakebutton back\" data-back>← Back to junk mail</button><h2>Connect faster!</h2><div class=\"meta\">From: ventas@internet-facil.example<br>To: vela.skyline@coralia.net<br>Date: Tuesday, October 4, 2005, 11:42</div><div class=\"bodytext\">Tired of waiting for a page to load? Switch to our new ultra-fast connection service today! Limited-time offer.</div><div class=\"attachment\">[INFORMACIÓN DEL SERVICIO NO DISPONIBLE]</div>"
+      "html": "<button class=\"fakebutton back\" data-back>← Back to junk mail</button><h2>Connect faster!</h2><div class=\"meta\">From: ventas@internet-facil.example<br>To: vela.skyline@coralia.net<br>Date: Tuesday, October 4, 2005, 11:42</div><div class=\"bodytext\">Tired of waiting for a page to load? Switch to our new ultra-fast connection service today! Limited-time offer.</div><div class=\"attachment\">[SERVICE INFORMATION UNAVAILABLE]</div>"
     },
     "draft-birthday": {
       "html": "<button class=\"fakebutton back\" data-back>← Back to drafts</button><h2>Happy birthday!!</h2><div class=\"meta\">To: alexasanch3z@hotmail.com<br>Guardado: Saturday, October 8, 2005, 22:14</div><div class=\"bodytext\">Alexa! Happy birthday. I hope you have a peaceful, lovely day. I'm not telling you what I bought you yet, but I hope you'll like it. Thanks for looking out for me even when I'm distracted with university. I'll give you your gift when we meet. And save me a piece of cake.</div><div class=\"attachment\">Unsent draft</div>"
@@ -427,7 +428,7 @@
       "html": "<button class=\"fakebutton back\" data-back>← Back to inbox</button><h2>Recovered message</h2><div class=\"meta\">From: <span>remitente desconocido</span><br>To: vela.skyline@coralia.net<br>Date: Tuesday, October 11, 2005, 00:03</div><div class=\"bodytext\">This message shouldn't be here.\n\nIf you've managed to see it, it means there's still something in this account they couldn't erase.</div>"
     },
     "frenzy": {
-      "html": "<button class=\"fakebutton back\" data-back>← Back to inbox</button><button type=\"button\" id=\"returnVoidButton\" aria-label=\"Salir de Void Mode y volver a Coralia Mail\">RETORNAR</button><h2>Thanks for worrying about me.</h2><div class=\"meta\">From: <span class=\"frenzy-name\">Frenzy</span> &lt;frenzy.x@hotmail.com&gt;<br>To: vela.skyline@coralia.net<br>Date: Tuesday, October 11, 2005, 00:17<br><span style=\"color:#8ca5a7\">This message doesn't appear in the activity log.</span></div><div class=\"bodytext\">Thanks for worrying about me.\n\nYou didn't need to speak so loudly when you came in.\n\n— F.</div><div class=\"attachment\" style=\"display:block;max-width:520px\"><div style=\"font-weight:bold;margin-bottom:8px\">♫ Sin título.wav</div><div style=\"font-size:11px;margin-bottom:10px\">Archivo adjunto · Grabación recuperada</div><audio data-localized-audio=\"sinTitulo\" controls preload=\"metadata\" style=\"width:100%\"><source src=\"Sin%20titulo.wav\" type=\"audio/wav\">Your browser cannot play this audio.</audio><div style=\"font-size:11px;margin-top:8px;color:#668f95\">Note: the sender does not appear in the sent history.</div></div>"
+      "html": "<button class=\"fakebutton back\" data-back>← Back to inbox</button><button type=\"button\" id=\"returnVoidButton\" aria-label=\"Exit Void Mode and return to Coralia Mail\">RETURN</button><h2>Thanks for worrying about me.</h2><div class=\"meta\">From: <span class=\"frenzy-name\">Frenzy</span> &lt;frenzy.x@hotmail.com&gt;<br>To: vela.skyline@coralia.net<br>Date: Tuesday, October 11, 2005, 00:17<br><span style=\"color:#8ca5a7\">This message doesn't appear in the activity log.</span></div><div class=\"bodytext\">Thanks for worrying about me.\n\nYou didn't need to speak so loudly when you came in.\n\n— F.</div><div class=\"attachment\" style=\"display:block;max-width:520px\"><div style=\"font-weight:bold;margin-bottom:8px\">♫ Untitled.wav</div><div style=\"font-size:11px;margin-bottom:10px\">Attachment · Recovered recording</div><audio data-localized-audio=\"sinTitulo\" controls preload=\"metadata\" style=\"width:100%\"><source src=\"Sin%20titulo.wav\" type=\"audio/wav\">Your browser cannot play this audio.</audio><div style=\"font-size:11px;margin-top:8px;color:#668f95\">Note: the sender does not appear in the sent history.</div></div>"
     },
     "unknown-room-1": {
       "html": "<button class=\"fakebutton back\" data-back>← Back to inbox</button><h2>How many doors were there?</h2><div class=\"meta\">From: usuario_desconocido@coralia.net<br>To: vela.skyline@coralia.net<br>Date: Tuesday, October 11, 2005, 01:26<br><span style=\"color:#8ca5a7\">The server couldn't verify the sender.</span></div><div class=\"bodytext\">I don't remember there being so many doors.\n\nThe room at the back wasn't on the floor plan. From the hallway it looked small, but inside it just kept going.\n\nDid you see it too?</div>"
@@ -442,10 +443,10 @@
       "html": "<button class=\"fakebutton back\" data-back>← Back to inbox</button><h2>READY?</h2><div class=\"meta\">From: bofinderdy@howmail.html<br>To: vela.skyline@coralia.net<br>Date: Wednesday, October 12, 2005, 23:59<br><span style=\"color:#8ca5a7\">The server couldn't verify the sender.</span></div><div class=\"bodytext\">Oh, little friend…\n\nYour lover will surely be there.\n\nBelieve me, after this,\nno one will want to look at them again.\n\nBut you'll find another problem…\nHow do you know this won't come back?\n\nYou'll see the tape,\nyou'll reach the building,\nand you'll find me.\n\nBut tell me, are you sure\nwhich one is reality?</div>"
     },
     "hidden-room": {
-      "html": "<button class=\"fakebutton back\" data-back>← Back</button><h2>IMG_111005_0317.JPG</h2><div class=\"meta\">Recovered file · 10/11/2005 · 03:17 AM</div><div class=\"bodytext\">The image is corrupted. However, something is written in the file metadata:</div><div class=\"attachment\" style=\"display:block;text-align:center;padding:28px 12px\"><div style=\"font-size:44px;letter-spacing:8px;color:#72b7b6\">◌ ◯ ◌</div><div style=\"margin-top:14px;color:#527e85\">YOU WERE NOT ALONE</div><div style=\"font-size:11px;margin-top:8px\">Vista previa no disponible</div></div>"
+      "html": "<button class=\"fakebutton back\" data-back>← Back</button><h2>IMG_111005_0317.JPG</h2><div class=\"meta\">Recovered file · 10/11/2005 · 03:17 AM</div><div class=\"bodytext\">The image is corrupted. However, something is written in the file metadata:</div><div class=\"attachment\" style=\"display:block;text-align:center;padding:28px 12px\"><div style=\"font-size:44px;letter-spacing:8px;color:#72b7b6\">◌ ◯ ◌</div><div style=\"margin-top:14px;color:#527e85\">YOU WERE NOT ALONE</div><div style=\"font-size:11px;margin-top:8px\">Preview unavailable</div></div>"
     },
     "hidden-note": {
-      "html": "<button class=\"fakebutton back\" data-back>← Back</button><h2>Note with no sender</h2><div class=\"meta\">Location: Coralia temporary data<br>Date: unknown</div><div class=\"bodytext\">No abras la puerta cuando vuelva a sonar.\n\nNo soy yo quien está escribiendo esto.</div>"
+      "html": "<button class=\"fakebutton back\" data-back>← Back</button><h2>Note with no sender</h2><div class=\"meta\">Location: Coralia temporary data<br>Date: unknown</div><div class=\"bodytext\">Don't open the door when it rings again.\n\nI'm not the one writing this.</div>"
     },
     "cuerpo-fallido": {
       "html": "<button class=\"fakebutton back\" data-back>← Back</button>\n        <h2>Log file: Failed Body</h2>\n        <div class=\"meta\">Location: Backup system · 555-3492</div>\n        <div class=\"secret-image-view\">\n          <img src=\"Cuerpo_fallido.jpg\" alt=\"Cuerpo Fallido - Frenzy\">\n          <div class=\"bodytext\" style=\"text-align:center\">The visual record shows thermal anomalies and distortion in the subject[cite: 2].</div>\n        </div>"
@@ -475,7 +476,7 @@
       "html": "<button class=\"fakebutton back\" data-back>← Back to inbox</button><h2>I left your lunch ready</h2><div class=\"meta\">From: nora.paz@hotmail.com<br>To: vela.skyline@coralia.net<br>Date: Wednesday, October 12, 2005, 13:32</div><div class=\"bodytext\">Vela, I left something ready for you in the kitchen. I don't know if you're going out again, but at least eat before you leave. You left your phone charging last night and I almost forgot to tell you.</div>"
     },
     "day12-andrea": {
-      "html": "<button class=\"fakebutton back\" data-back>← Back to inbox</button><h2>Are you coming on Friday?</h2><div class=\"meta\">From: andrea.mora@hotmail.com<br>To: vela.skyline@coralia.net<br>Date: Wednesday, October 12, 2005, 14:05</div><div class=\"bodytext\">Hey, we're planning something for Friday. Nothing big, just hanging out for a while after class. Are you in? Rafa said he'd bring something to eat, though he still doesn't know what lol.</div>"
+      "html": "<button class=\"fakebutton back\" data-back>← Back to inbox</button><h2>Are you coming on Friday?</h2><div class=\"meta\">From: andrea.mora@hotmail.com<br>To: vela.skyline@coralia.net<br>Date: Wednesday, October 12, 2005, 14:05</div><div class=\"bodytext\">Hey, we're planning something for Friday. Nothing big, just hanging out for a while after class. Are you in? Raphael said he'd bring something to eat, though he still doesn't know what lol.</div>"
     },
     "day12-rafa": {
       "html": "<button class=\"fakebutton back\" data-back>← Back to inbox</button><h2>I found the link</h2><div class=\"meta\">From: rafa_05@hotmail.com<br>To: vela.skyline@coralia.net<br>Date: Wednesday, October 12, 2005, 17:26</div><div class=\"bodytext\">Here's the page I told you about. It opens sometimes, and other times it just keeps loading. The design is awful, like it was made by someone who has no idea what they're doing. If it won't load, try again later.</div>"
@@ -487,7 +488,7 @@
       "html": "<button class=\"fakebutton back\" data-back>← Back to inbox</button><h2>Don't open it again</h2><div class=\"meta\">From: [unverified sender]<br>To: vela.skyline@coralia.net<br>Date: Wednesday, October 12, 2005, 22:14</div><div class=\"bodytext\">I didn't ask you to look for it.<br><br>I only wanted to know if it was still there.<br><br>Now that you've opened it again, don't close it like you did last time.<br><br><span style=\"color:#8ca5a7\">[MESSAGE NOT FOUND IN SERVER HISTORY]</span></div>"
     },
     "day13-derrybound": {
-      "html": "<button class=\"fakebutton back\" data-back>← Volver a la bandeja</button><h2>Los tengo</h2><div class=\"meta\">De: Derrybound<br>Para: Vela Nova &lt;vela.skyline@coralia.net&gt;<br>Fecha: Jueves, 13 de octubre de 2005, 00:03</div><div class=\"bodytext\">Los tengo.</div><div class=\"derrybound-video-wrap\"><video controls playsinline preload=\"metadata\" src=\"corrupted_buffer_video_teaser.mp4\" aria-label=\"Vídeo recibido de Derrybound\"></video></div>"
+      "html": "<button class=\"fakebutton back\" data-back>← Back to inbox</button><h2>I have them</h2><div class=\"meta\">From: Derrybound<br>To: Vela Nova &lt;vela.skyline@coralia.net&gt;<br>Date: Thursday, October 13, 2005, 00:03</div><div class=\"bodytext\">I have them.</div><div class=\"derrybound-video-wrap\"><video controls playsinline preload=\"metadata\" src=\"corrupted_buffer_video_teaser.mp4\" aria-label=\"Vídeo recibido de Derrybound\"></video></div>"
     }
   },
   "updates": {
@@ -898,7 +899,7 @@
     "Fichas construidas a partir de los correos recuperados. No rellenamos los huecos con suposiciones. En 2026, varias de estas personas no han podido ser localizadas.": "Profiles compiled from recovered emails. We won't fill gaps with assumptions. In 2026, several of these people could not be located.",
     "FICHA 001 · IDENTIDAD CONFIRMADA": "PROFILE 001 · IDENTITY CONFIRMED",
     "Último rastro: Coralia Mail · octubre de 2005": "Last trace: Coralia Mail · October 2005",
-    "20 años en los registros de la época; humana y bisexual. Estudiante universitaria y ayuda a sus padres en el almacén de ropa familiar. Sus mensajes la describen como tranquila, amable y observadora; cuando está sola puede ponerse ansiosa. Guarda dibujos y pequeños recuerdos, y le gustan la moda, los juegos de ritmo y los gatos.": "20 in the records from that time; human and bisexual. A university student who helps her parents at the family clothing warehouse. Her messages describe her as calm, kind, and observant; she can become anxious when alone. She keeps drawings and small mementos, and likes fashion, rhythm games, and cats.",
+    "20 años en los registros de la época. Estudiante universitaria y ayuda a sus padres en el almacén de ropa familiar. Sus mensajes la describen como tranquila, amable y observadora; cuando está sola puede ponerse ansiosa. Guarda dibujos y pequeños recuerdos, y le gustan la moda, los juegos de ritmo y los gatos.": "20 in the records from that time. A university student who helps her parents at the family clothing warehouse. Her messages describe her as calm, kind, and observant; she can become anxious when alone. She keeps drawings and small mementos, and likes fashion, rhythm games, and cats.",
     "La cuenta parece normal hasta que empiezan a aparecer archivos que no encajan con el resto de su correspondencia.": "The account seems normal until files begin appearing that don't fit with the rest of her correspondence.",
     "LOCALIZACIÓN ACTUAL: DESCONOCIDA": "CURRENT LOCATION: UNKNOWN",
     "FICHA 002 · ARCHIVO PARCIAL": "PROFILE 002 · PARTIAL FILE",
@@ -1095,6 +1096,8 @@
     "Teaser de Derrybound": "Derrybound teaser",
     "Adjunto al mensaje «Los tengo» · 13/10/2005": "Attached to the message “Los tengo” · 13/10/2005",
     "El vídeo original se conserva en español. Los subtítulos y cualquier otro material VHS se trabajarán por separado más adelante.": "The original video remains in Spanish. Subtitles and any other VHS material will be handled separately later.",
-    "También acepta la tilde; requiere que el mensaje exista.": "The accented spelling also works; the message must have been unlocked."
+    "También acepta la tilde; requiere que el mensaje exista.": "The accented spelling also works; the message must have been unlocked.",
+    "VERSIÓN 2.9 · RESTAURACIÓN DEL HUB": "VERSION 2.9 · HUB RESTORATION",
+    "Noticias": "News"
   }
 }

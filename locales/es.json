@@ -38,13 +38,14 @@
     "ready": "Coralia Mail está listo.",
     "noMessages": "No hay mensajes para mostrar.",
     "languageUnavailable": "La traducción al inglés todavía está en preparación.",
-    "hubVersion": "VERSIÓN 2.6 · INTERLUDIO / FELIZ HALLOWEEN",
+    "hubVersion": "VERSIÓN 2.9 · RESTAURACIÓN DEL HUB",
     "hubStatus": "ARCHIVE SYSTEM · 2026",
     "hubNav": {
       "home": "Inicio",
       "archives": "Archivos",
       "people": "Personas",
-      "about": "Sobre el proyecto"
+      "about": "Sobre el proyecto",
+      "news": "Noticias"
     },
     "hubEyebrow": "Notas del equipo · archivo en observación",
     "hubTitle": "Un Misterio<br>En Progreso",
@@ -215,7 +216,7 @@
       "date": "11/10/05 16:42"
     },
     "daily-friend": {
-      "sender": "Rafa · rafa_05@hotmail.com",
+      "sender": "Raphael · rafa_05@hotmail.com",
       "subject": "¿Te fuiste tan rápido?",
       "date": "10/10/05 09:14"
     },
@@ -240,7 +241,7 @@
       "date": "10/10/05 10:12"
     },
     "halloween-party": {
-      "sender": "Rafa",
+      "sender": "Raphael",
       "subject": "Re: ¿Hacemos algo para Halloween?",
       "date": "10/10/05 14:48"
     },
@@ -294,7 +295,7 @@
     },
     "day12-rafa": {
       "folder": "inbox",
-      "sender": "Rafa",
+      "sender": "Raphael",
       "subject": "Encontré el enlace",
       "date": "12/10/05 17:26"
     },
@@ -475,7 +476,7 @@
       "html": "<button class=\"fakebutton back\" data-back>← Volver a la bandeja</button><h2>Te dejé el almuerzo</h2><div class=\"meta\">De: nora.paz@hotmail.com<br>Para: vela.skyline@coralia.net<br>Fecha: Miércoles, 12 de octubre de 2005, 13:32</div><div class=\"bodytext\">Vela, te dejé algo preparado en la cocina. No sé si vas a salir otra vez, pero por lo menos come antes de irte. Anoche dejaste el teléfono cargando y casi se me olvida avisarte.</div>"
     },
     "day12-andrea": {
-      "html": "<button class=\"fakebutton back\" data-back>← Volver a la bandeja</button><h2>¿Vienes el viernes?</h2><div class=\"meta\">De: andrea.mora@hotmail.com<br>Para: vela.skyline@coralia.net<br>Fecha: Miércoles, 12 de octubre de 2005, 14:05</div><div class=\"bodytext\">Oye, estamos organizando lo del viernes. Nada complicado, solo juntarnos un rato después de clase. ¿Te apuntas? Rafa dijo que lleva algo para comer, aunque todavía no sabe qué jajaja.</div>"
+      "html": "<button class=\"fakebutton back\" data-back>← Volver a la bandeja</button><h2>¿Vienes el viernes?</h2><div class=\"meta\">De: andrea.mora@hotmail.com<br>Para: vela.skyline@coralia.net<br>Fecha: Miércoles, 12 de octubre de 2005, 14:05</div><div class=\"bodytext\">Oye, estamos organizando lo del viernes. Nada complicado, solo juntarnos un rato después de clase. ¿Te apuntas? Raphael dijo que lleva algo para comer, aunque todavía no sabe qué jajaja.</div>"
     },
     "day12-rafa": {
       "html": "<button class=\"fakebutton back\" data-back>← Volver a la bandeja</button><h2>Encontré el enlace</h2><div class=\"meta\">De: rafa_05@hotmail.com<br>Para: vela.skyline@coralia.net<br>Fecha: Miércoles, 12 de octubre de 2005, 17:26</div><div class=\"bodytext\">Te paso por fin la página que te había mencionado. A mí me abre a veces y otras se queda pensando. Tiene un diseño horrible, parece hecha por alguien que no sabe qué está haciendo. Si no carga, prueba más tarde.</div>"

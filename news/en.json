@@ -1,0 +1,31 @@
+{
+  "ui": {
+    "latestTitle": "Latest news",
+    "viewAll": "View all",
+    "eyebrow": "Project updates",
+    "pageTitle": "News & devlogs",
+    "pageIntro": "Project Coralia updates, development logs, and announcements.",
+    "loading": "Loading news…",
+    "empty": "There are no posts available yet.",
+    "error": "News could not be loaded. Please try again later.",
+    "devlog": "DEVLOG",
+    "update": "UPDATE",
+    "announcement": "ANNOUNCEMENT",
+    "inDevelopment": "In development"
+  },
+  "posts": [
+    {
+      "id": "v2-9-development-return",
+      "type": "devlog",
+      "date": "2026-11-28",
+      "title": "Coralia returns to active development",
+      "excerpt": "After a period of silence, work continues. Version 2.9 will focus on restoring the Hub, fixing bugs, and opening a dedicated space for project news.",
+      "status": "inDevelopment",
+      "body": [
+        "The Halloween update was released as planned. However, the content that was meant to follow needs more time: part of the next update depends on material being created in collaboration with two other people.",
+        "While that content is still being prepared, development of the website is becoming active again. Version 2.9 will focus on restoring the Hub’s dark blue appearance, fixing navigation and maintenance issues, and making development logs available directly from the site.",
+        "This version does not announce a release date for INTERLUDE or replace its narrative content. It is an update to the website and its communication tools."
+      ]
+    }
+  ]
+}

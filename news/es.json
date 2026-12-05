@@ -1,0 +1,31 @@
+{
+  "ui": {
+    "latestTitle": "Últimas noticias",
+    "viewAll": "Ver todas",
+    "eyebrow": "Actualizaciones del proyecto",
+    "pageTitle": "Noticias y devlogs",
+    "pageIntro": "Novedades, registros de desarrollo y anuncios de Project Coralia.",
+    "loading": "Cargando noticias…",
+    "empty": "Todavía no hay publicaciones disponibles.",
+    "error": "No se pudieron cargar las noticias. Inténtalo de nuevo más tarde.",
+    "devlog": "DEVLOG",
+    "update": "ACTUALIZACIÓN",
+    "announcement": "ANUNCIO",
+    "inDevelopment": "En desarrollo"
+  },
+  "posts": [
+    {
+      "id": "v2-9-development-return",
+      "type": "devlog",
+      "date": "2026-11-28",
+      "title": "Coralia vuelve al desarrollo activo",
+      "excerpt": "Después del silencio, el trabajo continúa. La versión 2.9 se centrará en restaurar el Hub, corregir errores y abrir un espacio para las noticias del proyecto.",
+      "status": "inDevelopment",
+      "body": [
+        "La actualización de Halloween llegó a publicarse como estaba previsto. Sin embargo, el contenido que debía venir después necesita más tiempo: parte de la nueva actualización depende de materiales creados en colaboración con otras dos personas.",
+        "Mientras ese contenido continúa preparándose, el desarrollo del sitio vuelve a estar activo. La versión 2.9 se enfocará en recuperar la apariencia azul oscuro del Hub, corregir problemas de navegación y mantenimiento, y hacer que los devlogs puedan consultarse directamente desde la página.",
+        "Esta versión no anuncia una fecha para INTERLUDIO ni sustituye su contenido narrativo. Es una actualización del sitio y de sus herramientas de comunicación."
+      ]
+    }
+  ]
+}
